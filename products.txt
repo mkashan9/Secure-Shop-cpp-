@@ -1,0 +1,5 @@
+ID Name Category Quantity Price
+001 milk food 6 250
+002 pen stationary 78 70
+006 butter dairy 282 4000
+008 gta game 50 1000
