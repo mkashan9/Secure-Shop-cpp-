@@ -1,6 +1,6 @@
 # SecureShop
 
-First Semester Project. Writing 3500 line code by hands was beautiful experience. All Credit Goes to my most favorite teacher Mr. Jawad Hassan(Thank you very much sir!!).\n
+First Semester Project. Writing 3500 line code by hands was beautiful experience. All Credit Goes to my most favorite teacher Mr. Jawad Hassan(Thank you very much sir!!).  
 SecureShop is a console-based shopping system written in C++ for a Programming Fundamentals project. It uses local text files to store its catalog and activity.
 
 ## Features
